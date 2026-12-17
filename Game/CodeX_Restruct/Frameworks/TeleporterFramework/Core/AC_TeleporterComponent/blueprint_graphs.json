@@ -125,7 +125,7 @@
   "generated_graphs": [
     {
       "name": "CE_SetTeleporterRef",
-      "guid": "4033DEA04DB0ED9767642D98695C0057",
+      "guid": "AA71759140EF38F60AD1E991946F2F02",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -134,7 +134,7 @@
     },
     {
       "name": "CE_ResetMovementInput",
-      "guid": "6D2DAB2A41204CAD6FCF5696E96DEA4C",
+      "guid": "5290AFEB4D1F2137879FBAB909B63AF4",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -143,7 +143,7 @@
     },
     {
       "name": "CE_CloseTeleportWidget",
-      "guid": "6D3A7C2541C590043A03D19E40A62631",
+      "guid": "786C114D4B55812A9FB6C2A1F72F564B",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -152,7 +152,7 @@
     },
     {
       "name": "CE_OpenTeleportWidget",
-      "guid": "339FB71745023E912EAB0C9AE61C0D2A",
+      "guid": "5F29E2F646AC86A4F543028C4820252E",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -161,7 +161,7 @@
     },
     {
       "name": "ReceiveBeginPlay",
-      "guid": "A508B5DB4C04520DCAAC018C81962B09",
+      "guid": "B746DFBF497CD6C489C1FBAB48B026DC",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -170,7 +170,7 @@
     },
     {
       "name": "InpActEvt_T_K2Node_InputKeyEvent_0",
-      "guid": "9CF5B7FC418053C349D74EBCF07D83B9",
+      "guid": "9425EFFB489F86739BF4539A0A4E85BD",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

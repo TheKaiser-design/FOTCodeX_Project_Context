@@ -40,7 +40,7 @@
   "generated_graphs": [
     {
       "name": "ReceiveTickAI",
-      "guid": "7A0126D644A31D8C67C824AC7B603D6C",
+      "guid": "F3979E3F4E81153C82F7FE904EE52829",
       "node_count": 3,
       "pin_count": 13,
       "connection_count": 5,
@@ -49,7 +49,7 @@
     },
     {
       "name": "ReceiveAbortAI",
-      "guid": "F960D0024BB1B4FEBA6EA1B9B48FA986",
+      "guid": "ECC371034DB87659BF8E679C4F9C23DB",
       "node_count": 3,
       "pin_count": 11,
       "connection_count": 4,
@@ -58,7 +58,7 @@
     },
     {
       "name": "ReceiveExecuteAI",
-      "guid": "1E27FF37470C0B19F89325A05E625962",
+      "guid": "49732A4E4FAD182EF38A7D910ED40B20",
       "node_count": 3,
       "pin_count": 11,
       "connection_count": 4,

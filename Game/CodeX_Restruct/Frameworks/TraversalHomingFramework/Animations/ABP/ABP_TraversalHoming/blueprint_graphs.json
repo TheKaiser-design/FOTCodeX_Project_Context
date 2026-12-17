@@ -74,7 +74,7 @@
   "generated_graphs": [
     {
       "name": "BlueprintInitializeAnimation",
-      "guid": "DA7007754FBD2B9F348309865CD10A2F",
+      "guid": "542B2F18455EEBF2A86DD4898D433BCF",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -83,7 +83,7 @@
     },
     {
       "name": "BlueprintUpdateAnimation",
-      "guid": "5B74451B484A2094760EE2823288D13D",
+      "guid": "EADBCB19475BBA6FD2FF13820F31EB06",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

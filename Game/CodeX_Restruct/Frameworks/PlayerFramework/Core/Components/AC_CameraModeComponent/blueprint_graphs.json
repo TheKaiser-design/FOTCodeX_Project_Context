@@ -338,7 +338,7 @@
   "generated_graphs": [
     {
       "name": "ReceiveTick",
-      "guid": "27395CD047A9BE43FBF8D08CC03E775E",
+      "guid": "5CC638BB4ED8E79454F6A98599E17AD4",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -347,7 +347,7 @@
     },
     {
       "name": "ReceiveBeginPlay",
-      "guid": "1628C2D443A2A56125BC2195B4C92FB1",
+      "guid": "9CC169F944C4237928F153BF6E430811",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,

@@ -124,8 +124,17 @@
   ],
   "generated_graphs": [
     {
+      "name": "AnimGraph__AnimFunc_MERGED",
+      "guid": "A6E03D504B299CEA85A3848FECBA2FBE",
+      "node_count": 2,
+      "pin_count": 3,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Manny_AnimGraphNode_TransitionResult_305F37BB4A5AD886760B8E99A5C561E1",
-      "guid": "2EEB42744DCCC2A99B791DBD35B4DAC5",
+      "guid": "D2BD77344D9EF4F904FAC4A2584757CD",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -134,7 +143,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Manny_AnimGraphNode_TransitionResult_305F37BB4A5AD886760B8E99A5C561E1_0",
-      "guid": "0890A8254965A76FC790659DD35D8A3B",
+      "guid": "C1EF258F48EC46BD47B58CBE830F2653",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -143,7 +152,7 @@
     },
     {
       "name": "BlueprintUpdateAnimation",
-      "guid": "D13FC04E40F53FFDB79C45A043AD717E",
+      "guid": "208E92F84B718545FA3DC790B28BD1F4",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -152,9 +161,27 @@
     },
     {
       "name": "BlueprintInitializeAnimation",
-      "guid": "D76674B746D1B159FB0AD3BE708FB967",
+      "guid": "A0E5A7054848B67B2B66D684934AECD0",
       "node_count": 2,
       "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "ExecuteUbergraph_ABP_Manny",
+      "guid": "087AB31441E93A4B0AC014A081256416",
+      "node_count": 151,
+      "pin_count": 313,
+      "connection_count": 39,
+      "exec_connection_count": 11,
+      "data_connection_count": 28
+    },
+    {
+      "name": "AnimGraph__AnimFunc",
+      "guid": "A6E03D504B299CEA85A3848FECBA2FBE",
+      "node_count": 2,
+      "pin_count": 3,
       "connection_count": 1,
       "exec_connection_count": 1,
       "data_connection_count": 0
@@ -162,12 +189,12 @@
   ],
   "stats": {
     "authored_graph_count": 1,
-    "generated_graph_count": 4,
+    "generated_graph_count": 7,
     "authored_node_count": 32,
     "authored_pin_count": 89,
     "authored_connection_count": 28,
-    "generated_node_count": 9,
-    "generated_pin_count": 24
+    "generated_node_count": 164,
+    "generated_pin_count": 343
   },
   "graph_files": [
     {

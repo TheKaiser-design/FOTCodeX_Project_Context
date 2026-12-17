@@ -84,7 +84,7 @@
   "generated_graphs": [
     {
       "name": "OnRevert",
-      "guid": "DDA2E3984DE6F08CF3EEB290A2FA9D1C",
+      "guid": "F2CA0CFD462316441F1FFBA38F79931F",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -93,7 +93,7 @@
     },
     {
       "name": "OnApply",
-      "guid": "32F0F35743FDE63D64171480CD54FD9B",
+      "guid": "11FCEFAF4B495BC39A46B781039CCC75",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

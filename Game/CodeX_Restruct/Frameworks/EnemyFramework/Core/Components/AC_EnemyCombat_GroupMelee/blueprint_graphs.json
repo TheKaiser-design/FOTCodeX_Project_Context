@@ -316,7 +316,7 @@
     },
     {
       "name": "Combat_InitializeProfileFromStyle",
-      "guid": "3EEA2B954ADF7EAB71C62D915DD035D4",
+      "guid": "31EEC82D472943BDF09524928602CFDC",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -325,7 +325,7 @@
     },
     {
       "name": "Combat_Interrupt",
-      "guid": "0A9FBCD94965246C04DA20BCF175E1A5",
+      "guid": "309F3CD44A156C45C0235ABDED7F670F",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -334,7 +334,7 @@
     },
     {
       "name": "ReceiveBeginPlay",
-      "guid": "D1E2DB1043D65FEB5947838E912BB830",
+      "guid": "61278B9543168614E2E057BD84EA0980",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -343,7 +343,7 @@
     },
     {
       "name": "Combat_OnAttackFinished",
-      "guid": "59CED4E2477B282F9928839F0A5AF05D",
+      "guid": "530E40AE458713B0505D6BA6B9B0E936",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -352,7 +352,7 @@
     },
     {
       "name": "CE_AttackPlayer",
-      "guid": "3A21DA034F323C5E17B7079B4D8CB762",
+      "guid": "E42A43FB4B0ACC450982A897F6B90D03",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -361,7 +361,7 @@
     },
     {
       "name": "CE_OnAttackFinished",
-      "guid": "1176B2C846306D89F7D2C28AA4476B8D",
+      "guid": "BDC0EB8E483CFC2B956C37A9AA04A132",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -370,7 +370,7 @@
     },
     {
       "name": "CE_UpdateAttackerCooldownMovement",
-      "guid": "566D58094BA4A5F13C8637BADBC2CDD4",
+      "guid": "FE5120134B39C6095A35BE9CADA7D92E",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -379,7 +379,7 @@
     },
     {
       "name": "CE_MoveToPlayer",
-      "guid": "754F577842D536AE436FE39CE8742937",
+      "guid": "6543571344B86E90393251A29626D257",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -388,7 +388,7 @@
     },
     {
       "name": "Combat_EndObserver",
-      "guid": "EDDBB93E4AAFEB1B9B3BC9ACF3AA137D",
+      "guid": "6916403847B77A82CF174282806A4FA5",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -397,7 +397,7 @@
     },
     {
       "name": "Combat_UpdateObserver",
-      "guid": "92F984AA412DC9D537D99D89EE9EF944",
+      "guid": "E4093A7F46C28406FB3BEFB145722D56",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -406,7 +406,7 @@
     },
     {
       "name": "Combat_BeginObserver",
-      "guid": "850A49F74E894EA8AA8A58B22310B9D7",
+      "guid": "8C65CB964FEDF49C426AACB8FA806638",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -415,7 +415,7 @@
     },
     {
       "name": "Combat_BeginAttacker",
-      "guid": "63226E76423F35893A759793E0361A6E",
+      "guid": "F6C489AB4902AF18A2973ABAE77B1826",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -424,7 +424,7 @@
     },
     {
       "name": "Combat_UpdateAttacker",
-      "guid": "7829736343D21BEBCD6217AD61431025",
+      "guid": "0182F332420BED955CCFF09BDC642EA4",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -433,7 +433,7 @@
     },
     {
       "name": "Combat_EndAttacker",
-      "guid": "3B1BBFE74B58C89F59809783886873F5",
+      "guid": "206A3ED04647FB8B9ECC5787A654B388",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -442,7 +442,7 @@
     },
     {
       "name": "OnSuccess_3C46673745FA21A7FE107281F21058AD",
-      "guid": "2510570D41A0EF9B1BDAFCBCDEAB3569",
+      "guid": "880E21864E96CFAAF51A87B447B494A6",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -451,7 +451,7 @@
     },
     {
       "name": "OnFail_3C46673745FA21A7FE107281F21058AD",
-      "guid": "2E06D5D049C362A942DB3393530B6CEE",
+      "guid": "6796E7E34FC8E5EC437E1AB974A859C6",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

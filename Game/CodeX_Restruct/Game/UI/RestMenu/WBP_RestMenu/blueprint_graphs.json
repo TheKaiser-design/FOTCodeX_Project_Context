@@ -259,7 +259,7 @@
   "generated_graphs": [
     {
       "name": "BndEvt__WBP_RestMenu_LeaveButton_K2Node_ComponentBoundEvent_5_OnRestEntryFocused__DelegateSignature",
-      "guid": "8C648EB3421B67F5F0B894BB49B687F2",
+      "guid": "584A38324993836609F5DABB9888A02D",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -268,7 +268,7 @@
     },
     {
       "name": "Tick",
-      "guid": "0C56EFA343E91C4F774AF4999535606C",
+      "guid": "09569DF44F48D0D1A283B2AC206CA2F8",
       "node_count": 3,
       "pin_count": 11,
       "connection_count": 4,
@@ -277,7 +277,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_RestButton_K2Node_ComponentBoundEvent_0_OnActivated__DelegateSignature",
-      "guid": "C9C6DED4424F96B73D70ECB01DED9962",
+      "guid": "4B9A623B4E058B7C1DA3D4A923293A58",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -286,7 +286,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_RestButton_K2Node_ComponentBoundEvent_1_OnRestEntryFocused__DelegateSignature",
-      "guid": "67D6F5A84ACEABE10091D0853C6C55E1",
+      "guid": "EE62AE424F16F85E278E759E4ED02AD3",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -295,7 +295,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_LeaveButton_K2Node_ComponentBoundEvent_4_OnActivated__DelegateSignature",
-      "guid": "BB200A7349B0A3EFA72E488993430AC6",
+      "guid": "915D5463451DA026CEF7F09C85131EC0",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -304,7 +304,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_TimeBackEntry_K2Node_ComponentBoundEvent_15_OnRestEntryFocused__DelegateSignature",
-      "guid": "5B820FBC4A23FE6BE18850BFC21B3FF6",
+      "guid": "C74D32174D1B4CA944494BAB481047F9",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -313,7 +313,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_TimeBackEntry_K2Node_ComponentBoundEvent_14_OnActivated__DelegateSignature",
-      "guid": "5DDB999B488AE5F158C453BD9CAEF1C6",
+      "guid": "0213E72942BCC349A556378C8E0914C3",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -322,7 +322,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_NightEntry_K2Node_ComponentBoundEvent_13_OnRestEntryFocused__DelegateSignature",
-      "guid": "9F5D7FD147EEE4FD8DCED49D05275153",
+      "guid": "5E00111642D51420A3480382F4601FC4",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -331,7 +331,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_NightEntry_K2Node_ComponentBoundEvent_12_OnActivated__DelegateSignature",
-      "guid": "F2DB22E2423E0D442E566B817E5474EA",
+      "guid": "E3524C0A4921C70989E11FA867EAFF0D",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -340,7 +340,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_NoonEntry_K2Node_ComponentBoundEvent_11_OnRestEntryFocused__DelegateSignature",
-      "guid": "396C5BB74BAE4C31B3E05FB729E4F511",
+      "guid": "E99FB554403C9E14C5A3E4AB7F66AF63",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -349,7 +349,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_NoonEntry_K2Node_ComponentBoundEvent_10_OnActivated__DelegateSignature",
-      "guid": "74602A254686E78DD312E3A393FAEC5B",
+      "guid": "F4B5DCEA456AB7989ED478AC1B97DDC7",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -358,7 +358,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_MorningEntry_K2Node_ComponentBoundEvent_9_OnRestEntryFocused__DelegateSignature",
-      "guid": "C45775F447412AE42D3BA2A250CAD77A",
+      "guid": "62A0ACCA40173DF32FF591ABF7575B8B",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -367,7 +367,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_MorningEntry_K2Node_ComponentBoundEvent_8_OnActivated__DelegateSignature",
-      "guid": "B57917434451C3E762C79090AAEC5AE9",
+      "guid": "B8392AED4AD8C9A4EDB6CC92859C9D79",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -376,7 +376,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_TimeInfoButton_K2Node_ComponentBoundEvent_7_OnRestEntryFocused__DelegateSignature",
-      "guid": "E75D1A854401FAC19638149DB9A1AE26",
+      "guid": "E9AD84144DA0327B5C145AA0BE83593B",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -385,7 +385,7 @@
     },
     {
       "name": "BndEvt__WBP_RestMenu_TimeInfoButton_K2Node_ComponentBoundEvent_6_OnActivated__DelegateSignature",
-      "guid": "EEBEF4474F8044DCB16E8AA636180212",
+      "guid": "35640BCD4A2D3F0B2D1F8A889352EABF",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

@@ -176,7 +176,7 @@
   "generated_graphs": [
     {
       "name": "CS_PickRandomStrafeDirection",
-      "guid": "B5D8FBE245B7FF462D36BCAA03621A5E",
+      "guid": "3B5EDC7949063D369C845F8315186C29",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -185,7 +185,7 @@
     },
     {
       "name": "Exit",
-      "guid": "908AF0DD4A3EF1765AE1159F881089F5",
+      "guid": "EB31E2254862ABC62ABBA9953D3C2D02",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -194,7 +194,7 @@
     },
     {
       "name": "Tick",
-      "guid": "40CD035F483F4BED604C9A971624C008",
+      "guid": "20C140B34A552EB0014BC99D535F561A",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -203,7 +203,7 @@
     },
     {
       "name": "Enter",
-      "guid": "3C91570344DCBCE997B0A993DA05F314",
+      "guid": "6AF79F7F41D788D24F068980F04436CB",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,

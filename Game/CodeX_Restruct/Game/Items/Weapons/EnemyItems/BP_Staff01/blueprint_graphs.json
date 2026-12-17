@@ -32,7 +32,7 @@
   "generated_graphs": [
     {
       "name": "ReceiveBeginPlay",
-      "guid": "F7693D51493F867F63523DB56C4CE79A",
+      "guid": "7933694D41A5962E876279AF85017D5A",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -41,7 +41,7 @@
     },
     {
       "name": "ReceiveActorBeginOverlap",
-      "guid": "AF0C42D144503CC861AE519486039FDE",
+      "guid": "B72C7FAD458DD67C00BFD1AE2C981CEA",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

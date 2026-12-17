@@ -222,7 +222,7 @@
   "generated_graphs": [
     {
       "name": "Spawn Peacock Projectile",
-      "guid": "08357035433C9314D62158AFF97950F3",
+      "guid": "81B2ECF44AF1046B47736BAF64BCC377",
       "node_count": 3,
       "pin_count": 31,
       "connection_count": 14,
@@ -231,7 +231,7 @@
     },
     {
       "name": "Spawn Shockwave Projectile",
-      "guid": "C1EB51A749162E4B713F70AFA5FC1FE2",
+      "guid": "C77A804A424D051787D8C3807E9CC84F",
       "node_count": 3,
       "pin_count": 31,
       "connection_count": 14,
@@ -240,7 +240,7 @@
     },
     {
       "name": "Spawn Arc Projectile",
-      "guid": "0F6779DC4FBF0BAB81C3F2B55E1B5328",
+      "guid": "F92DBE7040CFDE54AAF1B6953AF84323",
       "node_count": 3,
       "pin_count": 25,
       "connection_count": 11,
@@ -249,7 +249,7 @@
     },
     {
       "name": "Spawn Grid Projectile",
-      "guid": "F51842084CDF8A4803E3AD90F003A6D7",
+      "guid": "537B44234EC520B3DCDB74BD9F6F8B94",
       "node_count": 3,
       "pin_count": 25,
       "connection_count": 11,
@@ -258,7 +258,7 @@
     },
     {
       "name": "Spawn Direct Projectile",
-      "guid": "1D519BF8472991D2CF62D29EB8100225",
+      "guid": "4C3A1FA5455411278505CDB078B4C648",
       "node_count": 3,
       "pin_count": 29,
       "connection_count": 13,

@@ -108,7 +108,7 @@
   "generated_graphs": [
     {
       "name": "Exit",
-      "guid": "DD9424194DE16F899DA0F5833D7B67DB",
+      "guid": "3372B387408DD7EC35D095BC6BE925BB",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -117,7 +117,7 @@
     },
     {
       "name": "Tick",
-      "guid": "BC090275482F634150915391E46BD761",
+      "guid": "EACB80A546846EFF1445658FAC193919",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -126,7 +126,7 @@
     },
     {
       "name": "Enter",
-      "guid": "CF97B2364C15D9C0430B2B96447BA05E",
+      "guid": "55E6C01A481E2D7D4D23A28391F13FAD",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -135,7 +135,7 @@
     },
     {
       "name": "OnSuccess_260F487F451AB7FFFD32A7A37EBD56C3",
-      "guid": "6F5A4B924CB37254FD58B99ACB60052B",
+      "guid": "04E078C94C9672BB0E230AA720B37285",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -144,7 +144,7 @@
     },
     {
       "name": "OnFail_260F487F451AB7FFFD32A7A37EBD56C3",
-      "guid": "BF08CC6A427D73938D25C6928509E249",
+      "guid": "0BF83CBD403B09765E2A738BCAADBAEC",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

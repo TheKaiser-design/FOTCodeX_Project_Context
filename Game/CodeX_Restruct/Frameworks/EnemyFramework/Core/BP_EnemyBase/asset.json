@@ -49,7 +49,6 @@
       "/Game/CodeX_Restruct/Shared/Managers/BP_EnemyAIManager"
     ],
     "referencers": [
-      "/Game/CodeX_Restruct/Developer/Tests/H6/BP_H6ResourceVerification",
       "/Game/CodeX_Restruct/Frameworks/BossFramework/Bosses/Boss_UndeadPrince/BP_Boss_C",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BTDeco/BTDecorator_PlayerInRange",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BTDeco/BTDecorator_isAttacker",
@@ -62,6 +61,7 @@
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BTTask/BTTask_Retreat",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/AI/BehaviorTree/AIController_BasicEnemy",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Animations/ABP/ABP_Enemy",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Archetype/BP_Enemy_Elite",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Archetype/BP_Enemy_GroupMelee",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Archetype/BP_Enemy_Ranged",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Archetype/MeleeVariant/BP_Enemy_GroupMelee_SKSpear",
@@ -70,6 +70,7 @@
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/AC_EnemyCombat_GroupMelee",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/AC_EnemyCombat_Ranged",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/AC_EnemyWorldBehavior",
+      "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Components/Elite/AC_EnemyCombat_Elite",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Notifies/AN_ExecutionEnding",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Notifies/AN_OnEnemyAttackFinished",
       "/Game/CodeX_Restruct/Frameworks/EnemyFramework/Core/Notifies/AN_SpawnDeathNiagara",
@@ -78,7 +79,6 @@
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Actions/CombatAction/BP_PlayerAction_SSExecution",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/BP_PlayerBase",
       "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent",
-      "/Game/CodeX_Restruct/Frameworks/PlayerFramework/Core/Components/AC_PlayerShadowStrikeComponent1",
       "/Game/CodeX_Restruct/Shared/Managers/BP_EncountersSpawner",
       "/Game/CodeX_Restruct/Shared/Managers/BP_EnemyAIManager"
     ],
@@ -772,6 +772,23 @@
         "guid": "5CE8ABC34B918313F87811BF69F13F92",
         "friendly_name": "Observer Reentering Aggro Range ",
         "category": "Observer",
+        "property_flags": 65541,
+        "default_value": null,
+        "type": {
+          "category": "bool",
+          "sub_category": null,
+          "sub_category_object": null,
+          "container": null,
+          "is_reference": false,
+          "is_const": false,
+          "is_weak_pointer": false
+        }
+      },
+      {
+        "name": "bParticipatesInCombatRoster",
+        "guid": "925968984A21EE1CBB06F19DD3258931",
+        "friendly_name": "Participates in Combat Roster",
+        "category": "INVTEXT(\"Combat AI\")",
         "property_flags": 65541,
         "default_value": null,
         "type": {
@@ -1940,7 +1957,12 @@
         "SyncEnemyHealthPresentation",
         "UpdateEnemyHealthAfterHit",
         "CFA_ReadHealth",
-        "ReportShadowExecutionResolution"
+        "ReportShadowExecutionResolution",
+        "RegisterWithCombatRoster",
+        "UnregisterFromCombatRoster",
+        "NotifyCombatRosterOfDamage",
+        "NotifyCombatRosterOfRecovery",
+        "NotifyCombatRosterOfExecution"
       ],
       "macros": [
         "IsInAir"

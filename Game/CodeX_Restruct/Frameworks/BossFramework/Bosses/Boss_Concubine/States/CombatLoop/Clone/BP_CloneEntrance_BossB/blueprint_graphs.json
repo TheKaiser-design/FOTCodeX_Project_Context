@@ -91,7 +91,7 @@
   "generated_graphs": [
     {
       "name": "Exit",
-      "guid": "25D75D5B4B0411DB85C027B80D71E55C",
+      "guid": "5275103F4DF4C0A932A0529E9BA49678",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -100,7 +100,7 @@
     },
     {
       "name": "Tick",
-      "guid": "C15E36B2495EA7F91156DDA00B3BC582",
+      "guid": "6A488DDF4AC4B7EF6685628F381BDD52",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -109,7 +109,7 @@
     },
     {
       "name": "Enter",
-      "guid": "DD2BB3594FDFF17A1A25369AB3A4220B",
+      "guid": "073209044B42B1C50234E2B46C5ABCFD",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,

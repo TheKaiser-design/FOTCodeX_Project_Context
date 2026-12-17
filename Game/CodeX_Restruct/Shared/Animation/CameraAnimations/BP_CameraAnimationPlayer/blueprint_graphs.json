@@ -50,7 +50,7 @@
   "generated_graphs": [
     {
       "name": "EndCameraAnimation",
-      "guid": "AD87D074404423C7E318809674139DCA",
+      "guid": "B0A3BCC84FFA4321E831AB9B603B409C",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -59,7 +59,7 @@
     },
     {
       "name": "PlayCameraAnimation",
-      "guid": "64C3111B403193683E6AE0ADA09972B6",
+      "guid": "33FDDFCA4B6C5ECC053735BC718CB0E3",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

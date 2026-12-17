@@ -484,6 +484,23 @@
       }
     },
     {
+      "name": "bParticipatesInCombatRoster",
+      "guid": "925968984A21EE1CBB06F19DD3258931",
+      "friendly_name": "Participates in Combat Roster",
+      "category": "INVTEXT(\"Combat AI\")",
+      "property_flags": 65541,
+      "default_value": null,
+      "type": {
+        "category": "bool",
+        "sub_category": null,
+        "sub_category_object": null,
+        "container": null,
+        "is_reference": false,
+        "is_const": false,
+        "is_weak_pointer": false
+      }
+    },
+    {
       "name": "bReservedForShadowStrike",
       "guid": "E01CD99E428CF3E00E6127A26A541F22",
       "friendly_name": "Reserved for Shadow Strike",
@@ -1611,11 +1628,11 @@
       "name": "EventGraph",
       "kind": "event",
       "guid": "E4E7A79547574B8CC4F755B75ADADCE8",
-      "node_count": 597,
-      "pin_count": 1950,
-      "connection_count": 593,
-      "exec_connection_count": 282,
-      "data_connection_count": 311
+      "node_count": 578,
+      "pin_count": 1909,
+      "connection_count": 575,
+      "exec_connection_count": 283,
+      "data_connection_count": 292
     },
     {
       "name": "UserConstructionScript",
@@ -1681,11 +1698,11 @@
       "name": "CanBeGroupAttacker",
       "kind": "function",
       "guid": "5F7CBD3C4FFF31695C3398997EAD4E49",
-      "node_count": 15,
-      "pin_count": 40,
-      "connection_count": 14,
+      "node_count": 17,
+      "pin_count": 46,
+      "connection_count": 16,
       "exec_connection_count": 1,
-      "data_connection_count": 13
+      "data_connection_count": 15
     },
     {
       "name": "SetEnemyState",
@@ -1908,6 +1925,56 @@
       "data_connection_count": 13
     },
     {
+      "name": "RegisterWithCombatRoster",
+      "kind": "function",
+      "guid": "EC44EC2643D087A7F3254A85213A0E6B",
+      "node_count": 9,
+      "pin_count": 23,
+      "connection_count": 8,
+      "exec_connection_count": 2,
+      "data_connection_count": 6
+    },
+    {
+      "name": "UnregisterFromCombatRoster",
+      "kind": "function",
+      "guid": "C3AAF16C4386590B54C49CBC90033906",
+      "node_count": 9,
+      "pin_count": 23,
+      "connection_count": 8,
+      "exec_connection_count": 2,
+      "data_connection_count": 6
+    },
+    {
+      "name": "NotifyCombatRosterOfDamage",
+      "kind": "function",
+      "guid": "6FB557C245669D4DD68675AF17AA7FAA",
+      "node_count": 10,
+      "pin_count": 26,
+      "connection_count": 9,
+      "exec_connection_count": 2,
+      "data_connection_count": 7
+    },
+    {
+      "name": "NotifyCombatRosterOfRecovery",
+      "kind": "function",
+      "guid": "0C0D2D2F41604D35E154C78EF562215B",
+      "node_count": 9,
+      "pin_count": 23,
+      "connection_count": 8,
+      "exec_connection_count": 2,
+      "data_connection_count": 6
+    },
+    {
+      "name": "NotifyCombatRosterOfExecution",
+      "kind": "function",
+      "guid": "412E2DAA4EC1704EA8C004BB6CC22046",
+      "node_count": 11,
+      "pin_count": 29,
+      "connection_count": 10,
+      "exec_connection_count": 3,
+      "data_connection_count": 7
+    },
+    {
       "name": "IsInAir",
       "kind": "macro",
       "guid": "E4BF1E4F453A107CE04B48BE584D94C9",
@@ -2002,7 +2069,7 @@
     },
     {
       "name": "CE_StartDeadState",
-      "guid": "594E8D544ABEA2FF39297C97394FAE31",
+      "guid": "2DCA46D14CE0A565BA7D0AAF1CC76DCD",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2011,7 +2078,7 @@
     },
     {
       "name": "CE_UpdateDeadState",
-      "guid": "7E49775B44361D4F2673298E097CD9D3",
+      "guid": "462856E54AB8C171D8868C9A2731B45E",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2020,7 +2087,7 @@
     },
     {
       "name": "CE_StopDeadState",
-      "guid": "245195024E9393016F37FD8DE89365BB",
+      "guid": "113F697E4234857F569FD494647B9005",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2029,7 +2096,7 @@
     },
     {
       "name": "CE_PrepareDeathDissolveMaterials",
-      "guid": "88223B9849894E3272845D9E4E2079EA",
+      "guid": "F1DB93D943940CB6AC1AAA8D22DD7875",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2038,7 +2105,7 @@
     },
     {
       "name": "CE_StartDeathDissolve",
-      "guid": "A7AAD69949412EDCCD33D0B18DA50BF9",
+      "guid": "AF0885B14CD3E9F61683D68CDB597821",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2047,7 +2114,7 @@
     },
     {
       "name": "CE_StartDissolveTimer",
-      "guid": "338F27504FA5E7107F0F889DAF6C1533",
+      "guid": "D4347DA647CA928F6BB5898A5CD4A3D4",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2056,7 +2123,7 @@
     },
     {
       "name": "CE_StartAwakeningState",
-      "guid": "316B54174DB85D01AC1E7CB27EA3674B",
+      "guid": "5319478746AF6C381F87C69A894EB798",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2065,7 +2132,7 @@
     },
     {
       "name": "CE_StopAwakeningState",
-      "guid": "CC869BFA41EF0C01EDB2E4B1F2E7B9AC",
+      "guid": "298D319D438A4FF5C3214DAF4909D494",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2074,7 +2141,7 @@
     },
     {
       "name": "CE_UpdateAwakeningState",
-      "guid": "7AC47BAE427B273172B530A55BE3BBD2",
+      "guid": "98D455464A78409E8FBFC4B201F3CE50",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2083,7 +2150,7 @@
     },
     {
       "name": "CE_PrepareSpawnDissolveMaterials",
-      "guid": "97D117F34CF4C4C4FEFA319E14075FDF",
+      "guid": "D58551AD4B228A019AA8C4940780EDB4",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2092,7 +2159,7 @@
     },
     {
       "name": "CE_FinishAwakeningState",
-      "guid": "AD2DDA2B41B071B9D4B23583AD84CDC2",
+      "guid": "794FA2EA4EEAFA217DB513AB6C72453A",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2101,7 +2168,7 @@
     },
     {
       "name": "CE_StartDamageState",
-      "guid": "99A43C6140F4BE3F8BBFEAA1688C86C4",
+      "guid": "E67E5F524E0600CCE6DE869E033D44FF",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2110,7 +2177,7 @@
     },
     {
       "name": "CE_UpdateDamageState",
-      "guid": "03DA162F482CFB5FF76B5298E796A1E4",
+      "guid": "F15D0F8E4AC282B0BB9B1EA2F7E1CE8C",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2119,7 +2186,7 @@
     },
     {
       "name": "CE_StopDamageState",
-      "guid": "D027E6954FFB2DDF6C5214898A1A9949",
+      "guid": "DC010BB04C1B1476EC6503A178F2F56A",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2128,7 +2195,7 @@
     },
     {
       "name": "CE_FinishDamageState",
-      "guid": "625A49D24C7C24217C82E9996F654CDD",
+      "guid": "CE96C4534CB3CE0B64AABA9B6E46E58D",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2137,7 +2204,7 @@
     },
     {
       "name": "CE_StartRetreatState",
-      "guid": "32644EA541ED91F9459B0C956B38321C",
+      "guid": "7FB4B17548981C8AFD926F881A722212",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2146,7 +2213,7 @@
     },
     {
       "name": "CE_UpdateRetreatState",
-      "guid": "0DADB79844DF80C4AB7147BE6E18895F",
+      "guid": "B52929634A572F6EA80DB4B00B9D0197",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2155,7 +2222,7 @@
     },
     {
       "name": "CE_StopRetreatState",
-      "guid": "465A3962444759662C1AD4BE16A6ACFC",
+      "guid": "66A2489848C3D240C4D9F5B99073995A",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2164,7 +2231,7 @@
     },
     {
       "name": "BndEvt__BP_EnemyBase_ContextualAnimSceneActor_K2Node_ComponentBoundEvent_2_ContextualAnimSceneActorCompDelegate__DelegateSignature",
-      "guid": "5E9D69BD45D578753D93E9A373F31E28",
+      "guid": "78F1AEAD4E37F1BF44551F835A57FB24",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2173,7 +2240,7 @@
     },
     {
       "name": "OnMovementRestrictionChanged",
-      "guid": "A8424D3345B16DDED21820A38D251B48",
+      "guid": "357441F644C7736DDA0F96AB9B3CCDC0",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2182,7 +2249,7 @@
     },
     {
       "name": "OnCombatRestrictionChanged",
-      "guid": "99AD672446579D6BE81AA8B95EA66C7C",
+      "guid": "32287CF14E9341900ECD2588AA4C82F0",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2191,7 +2258,7 @@
     },
     {
       "name": "Combat_InitializeProfileFromStyle",
-      "guid": "3E03DAC34D8FD4129F411184243F02B7",
+      "guid": "07D6B21748E2BF10175A7FA968DC433C",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2200,7 +2267,7 @@
     },
     {
       "name": "Combat_Interrupt",
-      "guid": "4F4C6C204FEA9EE2A0CCD3B54EC89079",
+      "guid": "CF6378474527899B3774ADA8602402A5",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2209,7 +2276,7 @@
     },
     {
       "name": "Combat_OnAttackFinished",
-      "guid": "65979EC645A8AC409FD321B451A2AE79",
+      "guid": "8FE62BE6417BF3410E3A048830565D6D",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2218,7 +2285,7 @@
     },
     {
       "name": "Combat_UpdateObserver",
-      "guid": "8A4B91D04AC6AF75E51F6B9C66031B0D",
+      "guid": "00BCE3F04A5D8BEAAD8BA79A4F2C44F4",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2227,7 +2294,7 @@
     },
     {
       "name": "Combat_UpdateAttacker",
-      "guid": "66B07F2A491FE10C00534D85E55D0403",
+      "guid": "1D53DD1E4113BCA51F663685B6C97DD5",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2236,7 +2303,7 @@
     },
     {
       "name": "Combat_EndObserver",
-      "guid": "BA46586B484EAE736ECEDAA2A3FC187B",
+      "guid": "DB944FED4B51E289FBFA659C54C599C8",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2245,7 +2312,7 @@
     },
     {
       "name": "Combat_EndAttacker",
-      "guid": "2F83E5964E21AF0E206E0DBFD3CCE54F",
+      "guid": "C8FE5BED4F5C96056AED67A7B0399300",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2254,7 +2321,7 @@
     },
     {
       "name": "Combat_BeginObserver",
-      "guid": "3C1D8BB34231DF97730B76AD50D074B0",
+      "guid": "8C9BEEBB4D8C6B72F94BAD9F28806B08",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2263,7 +2330,7 @@
     },
     {
       "name": "Combat_BeginAttacker",
-      "guid": "DC959B494E71961A585EDE93301AF141",
+      "guid": "FE99984D4D807CDFB91A15BD1EE961D0",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2272,7 +2339,7 @@
     },
     {
       "name": "CE_FinishWakeUp",
-      "guid": "F926063F4D10914A095A9EB1068866B9",
+      "guid": "1B65B1B74C20F45FD21D94962CB5BAFD",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2281,7 +2348,7 @@
     },
     {
       "name": "CE_StartWakeUp",
-      "guid": "4BD4EE164F560E0AF441258D84049804",
+      "guid": "AF22ACAD4B4703CA342041BB16A4F0CE",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2290,7 +2357,7 @@
     },
     {
       "name": "CE_RequestCombatDisengage",
-      "guid": "76539D56400A23F36FE43CAC2886F973",
+      "guid": "00F18D9F433B48B7D3D74DA28D03061D",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2299,7 +2366,7 @@
     },
     {
       "name": "CE_OnWorldReturnCompleted",
-      "guid": "738D91744F052478A0AA1A80579CF085",
+      "guid": "8C230A2A4526C090A233AABBB14D1A01",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2308,7 +2375,7 @@
     },
     {
       "name": "CE_OnDisengageRequested",
-      "guid": "BCD2ED8548A2DAB23F25F8AD1B813E48",
+      "guid": "F632C91949F921417F5208829D44B681",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2317,7 +2384,7 @@
     },
     {
       "name": "CE_CompleteCombatEntry",
-      "guid": "D967133541DD9F05E813E99485E378AF",
+      "guid": "9783879849430D58F0BA5482FF24EC9A",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2326,7 +2393,7 @@
     },
     {
       "name": "CE_OnTargetDetected",
-      "guid": "FDAF6361497396A69245779336D36C7A",
+      "guid": "1B077D3E4BCD0BC4143B52B33312F5C2",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2335,7 +2402,7 @@
     },
     {
       "name": "BndEvt__BP_EnemyBase_AwarenessSphere_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature",
-      "guid": "7312448447EC1CE2E4A72285A9D4FF6A",
+      "guid": "08D9C878407DB51B5AE72185686162EB",
       "node_count": 3,
       "pin_count": 15,
       "connection_count": 6,
@@ -2344,7 +2411,7 @@
     },
     {
       "name": "BndEvt__BP_EnemyBase_AwarenessSphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature",
-      "guid": "85FA9A0241FF793D47A61CA215CD8938",
+      "guid": "CC86B6A04B0FBEF13527DDAA954F9EC1",
       "node_count": 3,
       "pin_count": 19,
       "connection_count": 8,
@@ -2353,7 +2420,7 @@
     },
     {
       "name": "CE_RequestCombatActivation",
-      "guid": "85B2F0624AEBFDCE2BC77EBA74185D24",
+      "guid": "E324A32A4AD59E133BCC83B902A9B037",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2362,7 +2429,7 @@
     },
     {
       "name": "CE_ResolveExecutionEnding",
-      "guid": "686F1BC441A0E4F6066B51882D2537CA",
+      "guid": "AA2147BB436C102E15440ABBB78CDB10",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2371,7 +2438,7 @@
     },
     {
       "name": "CE_UpdateExecutionDamage",
-      "guid": "583A5AAC47A9863C0C3A1186746D5974",
+      "guid": "DF6FFAA6499D46D395C6259A3943BA45",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2380,7 +2447,7 @@
     },
     {
       "name": "CE_StopExecutionState",
-      "guid": "15C66FD6415BE958DEAF419201262993",
+      "guid": "656D533840A092B1D8173BA7D99592C4",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2389,7 +2456,7 @@
     },
     {
       "name": "CE_UpdateExecutionState",
-      "guid": "8A5B64D649102ED5E54227AAE2F7E627",
+      "guid": "6982CDDB4E6E394CCCE88D93C787D35D",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2398,7 +2465,7 @@
     },
     {
       "name": "CE_StartExecutionState",
-      "guid": "BD678D9B4EE95B72670FEBBF67EEB4E0",
+      "guid": "F1FD1279454B3C02A44F2B9E91CF9D7D",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2407,7 +2474,7 @@
     },
     {
       "name": "BPI_OnExecutionCanceled",
-      "guid": "38362ED84E05ABAD7EEAF5BD4C657CC4",
+      "guid": "79F09AD746DE0F9BC3C8EE86B5016ED2",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2416,7 +2483,7 @@
     },
     {
       "name": "BPI_OnExecutionFinished",
-      "guid": "02D8AED14614EE5CD1ADD799D25BD78B",
+      "guid": "B0028AA841D02844FC9F49A45D62623B",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2425,7 +2492,7 @@
     },
     {
       "name": "BPI_OnExecutionStarted",
-      "guid": "5076B6BF4D5BC7B3C83F16B95F26C9C3",
+      "guid": "4C1C8A0647101F2318F383AD64781DF0",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2434,7 +2501,7 @@
     },
     {
       "name": "CE_RefreshDamageState",
-      "guid": "6FF67CB441CC23DA6B44E69071E51598",
+      "guid": "C7DCCFAB488CE4EC80663B99706F1C22",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2443,7 +2510,7 @@
     },
     {
       "name": "CE_UpdateHitReactType",
-      "guid": "D8F8B7A94C38472A17FEEA982ADD2B93",
+      "guid": "D703C555492D0CDFEFDD86868919DF33",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2452,7 +2519,7 @@
     },
     {
       "name": "ReceiveEndPlay",
-      "guid": "02AC481249C5FC427028E59C54932ECD",
+      "guid": "749941B34CB6E83242E0D5B59CAF222C",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2461,7 +2528,7 @@
     },
     {
       "name": "CS_BuildContext",
-      "guid": "FC95BBB3494AE4CFA4F3CCB9073940BA",
+      "guid": "FEE63E6C4CF7F17CFA98049C243C9573",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2470,7 +2537,7 @@
     },
     {
       "name": "CS_RandomDodger",
-      "guid": "054CD75848E90249FFF85EA47600D38C",
+      "guid": "34D6B33D45F55BC2535798862D4D92A0",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2479,7 +2546,7 @@
     },
     {
       "name": "CS_DoDamage",
-      "guid": "C2D303B6405D5720DF97299C133A56E9",
+      "guid": "043E9EB04D02FEE7F3D9D0B58FEBD2B4",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2488,7 +2555,7 @@
     },
     {
       "name": "CS_FacePlayer",
-      "guid": "046FB102410635AB7BC50F8C2869EA9F",
+      "guid": "31C471E044649FDB27F1DBA1289D2AF2",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2497,7 +2564,7 @@
     },
     {
       "name": "ReceiveTick",
-      "guid": "BC5EA379484F0FFE161AAA852445C46A",
+      "guid": "299A2BC647C6F5890C36208EAB0FCDA8",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2506,7 +2573,7 @@
     },
     {
       "name": "ReceiveBeginPlay",
-      "guid": "5E39B5DE4D37091545EDDCB224903089",
+      "guid": "45125F6C48F43BD43D8EE6BEAA8F95A9",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2515,7 +2582,7 @@
     },
     {
       "name": "CE_BloodDecals",
-      "guid": "CBB8A7E04B7E4E4226A14694A3DFE3EB",
+      "guid": "42FB2BE34B58112B1312AE971F225197",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2524,7 +2591,7 @@
     },
     {
       "name": "ReceiveAnyDamage",
-      "guid": "BD25B62F48A2110B4F0411BB076E209E",
+      "guid": "BAAEA58B43468BE5112D51828D5C8BE0",
       "node_count": 3,
       "pin_count": 15,
       "connection_count": 6,
@@ -2533,7 +2600,7 @@
     },
     {
       "name": "OnCompleted_410EAF9347BD42F85791BAA473F054A5",
-      "guid": "F9CE46FB435FDEA78122588BB254E540",
+      "guid": "144B98314C0FF6EC3CC731B392929E45",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2542,7 +2609,7 @@
     },
     {
       "name": "OnBlendOut_410EAF9347BD42F85791BAA473F054A5",
-      "guid": "A9D8A27E4D6BFECBD8A1CA86A3682756",
+      "guid": "8360ED7D456C925635AB66AB78E9A797",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2551,7 +2618,7 @@
     },
     {
       "name": "OnInterrupted_410EAF9347BD42F85791BAA473F054A5",
-      "guid": "0624F813442566401E169A9C155812C3",
+      "guid": "412921114C752DF8334865A338E1541D",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2560,7 +2627,7 @@
     },
     {
       "name": "OnNotifyBegin_410EAF9347BD42F85791BAA473F054A5",
-      "guid": "48EB3E0F46E9C33CBF7408AB7513DA17",
+      "guid": "B0E9DCF14CE2BF2BE1936490B2762BF7",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2569,7 +2636,7 @@
     },
     {
       "name": "OnNotifyEnd_410EAF9347BD42F85791BAA473F054A5",
-      "guid": "0153AA2442B75858D2910B89C2735170",
+      "guid": "D79E15CB4856B6BCFC12258669FA4037",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -2578,7 +2645,7 @@
     },
     {
       "name": "Timeline_DeathDissolve__UpdateFunc",
-      "guid": "55CAD9734795C78EFF6821BE6CF9377D",
+      "guid": "3912404D41D453D0D568688A0F49804B",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2587,7 +2654,7 @@
     },
     {
       "name": "Timeline_DeathDissolve__FinishedFunc",
-      "guid": "B395C95A44795A8E27305ABB7BA0F745",
+      "guid": "8DD0C0CD49A59161CD79B7827EDDD09E",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2596,7 +2663,7 @@
     },
     {
       "name": "Timeline_SpawnDissolve__UpdateFunc",
-      "guid": "1E12172E4A0D8E2415C9978476A9517F",
+      "guid": "054933E5460FE3B754D5E7AA46B9B789",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2605,7 +2672,7 @@
     },
     {
       "name": "Timeline_SpawnDissolve__FinishedFunc",
-      "guid": "23ABE20E4EF854143309DF9AC5C7F540",
+      "guid": "0F8CC89C4382F9F981500384892F641D",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2614,11 +2681,11 @@
     }
   ],
   "stats": {
-    "authored_graph_count": 31,
+    "authored_graph_count": 36,
     "generated_graph_count": 77,
-    "authored_node_count": 1057,
-    "authored_pin_count": 3377,
-    "authored_connection_count": 1094,
+    "authored_node_count": 1088,
+    "authored_pin_count": 3466,
+    "authored_connection_count": 1121,
     "generated_node_count": 210,
     "generated_pin_count": 576
   },
@@ -2684,6 +2751,21 @@
       "file": "graphs/InitializePassiveAwareness.json"
     },
     {
+      "name": "NotifyCombatRosterOfDamage",
+      "kind": "function",
+      "file": "graphs/NotifyCombatRosterOfDamage.json"
+    },
+    {
+      "name": "NotifyCombatRosterOfExecution",
+      "kind": "function",
+      "file": "graphs/NotifyCombatRosterOfExecution.json"
+    },
+    {
+      "name": "NotifyCombatRosterOfRecovery",
+      "kind": "function",
+      "file": "graphs/NotifyCombatRosterOfRecovery.json"
+    },
+    {
       "name": "PickObserverStrafeMode",
       "kind": "function",
       "file": "graphs/PickObserverStrafeMode.json"
@@ -2692,6 +2774,11 @@
       "name": "RegisterCombatBehavior",
       "kind": "function",
       "file": "graphs/RegisterCombatBehavior.json"
+    },
+    {
+      "name": "RegisterWithCombatRoster",
+      "kind": "function",
+      "file": "graphs/RegisterWithCombatRoster.json"
     },
     {
       "name": "ReportShadowExecutionResolution",
@@ -2747,6 +2834,11 @@
       "name": "UnequipAllWeapon",
       "kind": "function",
       "file": "graphs/UnequipAllWeapon.json"
+    },
+    {
+      "name": "UnregisterFromCombatRoster",
+      "kind": "function",
+      "file": "graphs/UnregisterFromCombatRoster.json"
     },
     {
       "name": "UpdateDistanceToPlayer",

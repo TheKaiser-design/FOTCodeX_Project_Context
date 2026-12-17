@@ -176,7 +176,7 @@
   "generated_graphs": [
     {
       "name": "CS_PickRandomStrafeDirection",
-      "guid": "49007376412C4882A90E878810E56D3D",
+      "guid": "30FD2733438ADD0752CAA59DBA8CCAB6",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -185,7 +185,7 @@
     },
     {
       "name": "Exit",
-      "guid": "9F23F16F44604E33184E9398FD85920B",
+      "guid": "B03B5AAE4A9327042FA737AAF23CA59A",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -194,7 +194,7 @@
     },
     {
       "name": "Tick",
-      "guid": "A022E88340CE32748C4592A5A8F5E22C",
+      "guid": "0246682C410B07EE762C52829DE46519",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -203,7 +203,7 @@
     },
     {
       "name": "Enter",
-      "guid": "7058E3C24ADCEB7411062A93E1251A1B",
+      "guid": "42B7F1DE43B437077952F4A4D43E0F6D",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -212,7 +212,7 @@
     },
     {
       "name": "OnSuccess_562D89E846EA8CD8F44E4BBD6AFE3ECF",
-      "guid": "5F3F54C94A77DBCCC993D39E771246EE",
+      "guid": "08F350144EC61D1ED1F52CBB9F1AB23E",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -221,7 +221,7 @@
     },
     {
       "name": "OnFail_562D89E846EA8CD8F44E4BBD6AFE3ECF",
-      "guid": "6DC3EDB84435626A6830968ECF9EF738",
+      "guid": "5EC1D5EE4BA135F9E8A6CEA02E5CD196",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,

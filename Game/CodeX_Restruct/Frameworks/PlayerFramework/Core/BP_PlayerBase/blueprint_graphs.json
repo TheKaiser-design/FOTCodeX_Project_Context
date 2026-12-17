@@ -2381,521 +2381,8 @@
       "data_connection_count": 1
     },
     {
-      "name": "InpActEvt_Gamepad_RightShoulder_K2Node_InputKeyEvent_4",
-      "guid": "1E6068174EE4F93A617E9C9028E92FB9",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "InpActEvt_Zero_K2Node_InputDebugKeyEvent_0",
-      "guid": "BBBBE627466C30848992E1A09AF36E0D",
-      "node_count": 3,
-      "pin_count": 11,
-      "connection_count": 4,
-      "exec_connection_count": 2,
-      "data_connection_count": 2
-    },
-    {
-      "name": "InpActEvt_F_K2Node_InputKeyEvent_3",
-      "guid": "2251C7C847C6389A1D808B8A62CCFABC",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "InpActEvt_MiddleMouseButton_K2Node_InputKeyEvent_2",
-      "guid": "09F1D8AE4425048962D3ACB46522DD84",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnNotifyEnd_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "C93AB76C4970953C7A68DCA1241AAF88",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnNotifyBegin_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "C107380F42C13B01B8FE8F95B7BBC56C",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnInterrupted_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "F56F3FEA408F3381072A8EBCD0835F79",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnBlendOut_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "3B0207C44D60FC9243272B8E76099709",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnCompleted_7F763E98412AA6A2650DF28E7A76937A",
-      "guid": "C20EA2DD407E68551024F6AB0633E4CF",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnNotifyEnd_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "8468F39140231D15E5D1BC802D7ECFF7",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnNotifyBegin_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "4AB29F1D4C36D59837AF618FE0881FBC",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnInterrupted_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "F636EA5F4FCE1FB0E03F4E81BEEE4E8F",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnBlendOut_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "394312EC46EB4B1BFA9B32AFFD9B9872",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnCompleted_FB59ECBE4D9265F301655DACE7DE41A2",
-      "guid": "5D4DFB0E4C2960EEF4BAA79E3A61E04F",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "InpActEvt_V_K2Node_InputKeyEvent_1",
-      "guid": "E5293B4140B01F091FC5A188BA264AFF",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "InpActEvt_F8_K2Node_InputKeyEvent_0",
-      "guid": "23AD246140FC2F7E226A2585F792E68A",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "BndEvt__BP_ThirdPersonCharacter_TargetSystem_K2Node_ComponentBoundEvent_1_ComponentOnTargetLockedOnOff__DelegateSignature",
-      "guid": "1458048246131AE4CF1512A37FF9049B",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CS_PlayAnim",
-      "guid": "9DA78741432F764325A865A8DFDDE600",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CS_ResetBlock",
-      "guid": "F81C024B4DE33F60C17D559D2726FC85",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "BndEvt__BP_ThirdPersonCharacter_TargetSystem_K2Node_ComponentBoundEvent_0_ComponentOnTargetLockedOnOff__DelegateSignature",
-      "guid": "5E87154440C2CBD6F7EB22ACB695E9FF",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "ReceiveAnyDamage",
-      "guid": "D24E121E4F121A17F0CC44888A834363",
-      "node_count": 3,
-      "pin_count": 15,
-      "connection_count": 6,
-      "exec_connection_count": 2,
-      "data_connection_count": 4
-    },
-    {
-      "name": "CS_SetAllReferences",
-      "guid": "EA45F10B43CDE847B066C18D69350E32",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_LauchCharacterUtil",
-      "guid": "DC17803541684A47869468A7304A810A",
-      "node_count": 3,
-      "pin_count": 13,
-      "connection_count": 5,
-      "exec_connection_count": 2,
-      "data_connection_count": 3
-    },
-    {
-      "name": "ReceiveBeginPlay",
-      "guid": "5090E77D4008DDEBCA750E99FD381E66",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "SetAttackClampActive",
-      "guid": "B7560A0B4465455FD33E7B8B46C2C55D",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CS_TickAttackClamp",
-      "guid": "C553765C4ECD234383FAB886382B9EA0",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "ReceiveTick",
-      "guid": "54B4F88E4F087F3EC62B8391FDE255EB",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CS_SlowGlobalTimeDilation",
-      "guid": "2C4EF7B34EF2DA92BB4EE7AA6D65D5F8",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_ResetGlobalTimeDilation",
-      "guid": "561CFF33401D9E34EE08A5B2780C25ED",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "ApplyResolvedHit",
-      "guid": "344BB2AD405D9BC3B275AB9554A2137F",
-      "node_count": 3,
-      "pin_count": 17,
-      "connection_count": 7,
-      "exec_connection_count": 2,
-      "data_connection_count": 5
-    },
-    {
-      "name": "CS_FaceTarget",
-      "guid": "34A433F341AA782AFD6A5EA695B354F2",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_SetOrientationAndFace",
-      "guid": "E5D5D4644B71FEE4B4D65AAAAA77966B",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_CreateDebugWidget",
-      "guid": "50186CE440B46A7135A8B8896FE072E2",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_ReceiveBossDebugText",
-      "guid": "C1EB4EE644C7C1893161A2ADE4051464",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CS_SetExecuted",
-      "guid": "5057845442E21E3C688F1B88B12ED68F",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_PlayExecutedCamera",
-      "guid": "C33DCD1C431676AE4D2C02BD0C2B2B43",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_ToggleLocomotion",
-      "guid": "3CA3BE9F48C9991022BDC79D6A163100",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_DoDamage",
-      "guid": "C81AE52F4A66658770FA7FA4D4A193DE",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_PlayExecutionCamera",
-      "guid": "BD14D93743B9DBFE4710388E8F2C698E",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_HitTImer",
-      "guid": "F238F958457EFF577DACB8ADFAC3A7A6",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_ResetHitCounter",
-      "guid": "74CF05284DD6AD9757BBE5A7745F276E",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CS_PlayCameraShake",
-      "guid": "2ED310D841317BCC62A29F8457A29799",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "OnLanded",
-      "guid": "42B0CC594B74C915EBC2459261ED4CE2",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "BndEvt__ThirdPersonCharacter_BP_CapsuleComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature",
-      "guid": "A8E68FD74D453E1B03C19BBF5146730A",
-      "node_count": 3,
-      "pin_count": 19,
-      "connection_count": 8,
-      "exec_connection_count": 2,
-      "data_connection_count": 6
-    },
-    {
-      "name": "BndEvt__BP_ThirdPersonCharacter_CapsuleComponent_K2Node_ComponentBoundEvent_29_ComponentHitSignature__DelegateSignature",
-      "guid": "B5C292FD44174F9CBCC81D83673BDDBC",
-      "node_count": 3,
-      "pin_count": 17,
-      "connection_count": 7,
-      "exec_connection_count": 2,
-      "data_connection_count": 5
-    },
-    {
-      "name": "CE_ForceBackToCommon",
-      "guid": "899727034E9B1525BA2E0E9C70B877E9",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CE_EquipKatana",
-      "guid": "ABBE7AC94568D8B4E8E1BC84EDCFCBF0",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CE_EquipSNS",
-      "guid": "9021DA5F4484A4E4E2BAA19C9AE6D2C5",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CE_EquipCommon",
-      "guid": "BF7B77524AC90E72F9C3969F92C14AEA",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CE_EquipTwinblades",
-      "guid": "805D4914406A6842735CA88D5F841C9A",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "BndEvt__BP_PlayerBase_AC_EquipmentComponent_K2Node_ComponentBoundEvent_2_OnEquipmentSlotChanged__DelegateSignature",
-      "guid": "A3230AE540DF1498CC5EADB43B7AA077",
-      "node_count": 3,
-      "pin_count": 13,
-      "connection_count": 5,
-      "exec_connection_count": 2,
-      "data_connection_count": 3
-    },
-    {
-      "name": "CE_DebugEquipStarterInventory",
-      "guid": "9F06FD6140F316CC1B440B8832128680",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "BndEvt__BP_PlayerBase_AC_CharacterStatsComponent_K2Node_ComponentBoundEvent_3_OnStatsChanged__DelegateSignature",
-      "guid": "553DB8814CD02182C9DB7F920BBA8505",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "BndEvt__BP_PlayerBase_AC_ProgressionComponent_K2Node_ComponentBoundEvent_5_OnProgressionChanged__DelegateSignature",
-      "guid": "84F6D37843D805C4957792A5A339082D",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CE_TransitionPose",
-      "guid": "D5620D37420CB97053A6FCBEC12E4EFE",
-      "node_count": 3,
-      "pin_count": 9,
-      "connection_count": 3,
-      "exec_connection_count": 2,
-      "data_connection_count": 1
-    },
-    {
-      "name": "CE_Equip",
-      "guid": "FC70EAA74272272B9F0CE58490131040",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CE_Unequip",
-      "guid": "EC051749470CFDF45D0F31BE8D886109",
-      "node_count": 2,
-      "pin_count": 5,
-      "connection_count": 1,
-      "exec_connection_count": 1,
-      "data_connection_count": 0
-    },
-    {
-      "name": "CE_StartBlocking",
-      "guid": "C36A413646D4B6746011F39068A018FC",
+      "name": "CFA_ApplyDetectedMeleeHit",
+      "guid": "4D40ABB4462481C1190C01B302B5617C",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -2904,7 +2391,7 @@
     },
     {
       "name": "BndEvt__BP_PlayerBase_AC_EquipmentComponent_K2Node_ComponentBoundEvent_6_OnActiveWeaponChanged__DelegateSignature",
-      "guid": "41F606D44E664616A515A9B04C9AC6F4",
+      "guid": "5E057F81423038C26CD072BB6988946E",
       "node_count": 3,
       "pin_count": 15,
       "connection_count": 6,
@@ -2912,13 +2399,526 @@
       "data_connection_count": 4
     },
     {
-      "name": "CFA_ApplyDetectedMeleeHit",
-      "guid": "ED60B0CA4D4F38AAB0868FA953C4FB5E",
+      "name": "CE_StartBlocking",
+      "guid": "ED0451474E007AC8DD69FC9F1C47E725",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
       "exec_connection_count": 1,
       "data_connection_count": 0
+    },
+    {
+      "name": "CE_Unequip",
+      "guid": "073A26AF4F56A31F1013C983541915F0",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CE_Equip",
+      "guid": "1AF4A2D24A099356CC79768ED30AF9D3",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CE_TransitionPose",
+      "guid": "E922EB744C703867EFE71A8B06A78194",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "BndEvt__BP_PlayerBase_AC_ProgressionComponent_K2Node_ComponentBoundEvent_5_OnProgressionChanged__DelegateSignature",
+      "guid": "FBB88D544FB2B690074EDEA7B74BE764",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "BndEvt__BP_PlayerBase_AC_CharacterStatsComponent_K2Node_ComponentBoundEvent_3_OnStatsChanged__DelegateSignature",
+      "guid": "FDF9BE324D2162DD701F79A9D0A7B24A",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CE_DebugEquipStarterInventory",
+      "guid": "E0F9D1F4491FDFC9D0E9D7A6CA4C52B1",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "BndEvt__BP_PlayerBase_AC_EquipmentComponent_K2Node_ComponentBoundEvent_2_OnEquipmentSlotChanged__DelegateSignature",
+      "guid": "FF7C44AA4324777C14EB21AAF6F2F3D3",
+      "node_count": 3,
+      "pin_count": 13,
+      "connection_count": 5,
+      "exec_connection_count": 2,
+      "data_connection_count": 3
+    },
+    {
+      "name": "CE_EquipTwinblades",
+      "guid": "B844D42B42C8A019E9E38CACB2FC749D",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CE_EquipCommon",
+      "guid": "756D4D664F7866FFF81A8B9F2249DD83",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CE_EquipSNS",
+      "guid": "ECE20E474288DBDD5B14B8A4C99BDF76",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CE_EquipKatana",
+      "guid": "0983AACD4A1FEE42E6F86694709EDE03",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CE_ForceBackToCommon",
+      "guid": "85BEF9AD40123B9D8953688522CE15FE",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "BndEvt__BP_ThirdPersonCharacter_CapsuleComponent_K2Node_ComponentBoundEvent_29_ComponentHitSignature__DelegateSignature",
+      "guid": "E06EDC1D4E1B1D7517006BAFE207D055",
+      "node_count": 3,
+      "pin_count": 17,
+      "connection_count": 7,
+      "exec_connection_count": 2,
+      "data_connection_count": 5
+    },
+    {
+      "name": "BndEvt__ThirdPersonCharacter_BP_CapsuleComponent_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature",
+      "guid": "86AA83354C0CDCDE50FF1DB916771670",
+      "node_count": 3,
+      "pin_count": 19,
+      "connection_count": 8,
+      "exec_connection_count": 2,
+      "data_connection_count": 6
+    },
+    {
+      "name": "OnLanded",
+      "guid": "85CC4FB64AB1F366FC9643ACA39DC2C4",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CS_PlayCameraShake",
+      "guid": "F2137C754FBBA56A5454E7947C1A905A",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CS_ResetHitCounter",
+      "guid": "8B82986F4E9FC1EB9193A6A892BB4DC9",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_HitTImer",
+      "guid": "183671804C25B8FCE60C1FB5B33E8B72",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_PlayExecutionCamera",
+      "guid": "4422253E4939333B8ADC678118DA5778",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_DoDamage",
+      "guid": "9E6BA5AF4162676278CADDA446A82D10",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_ToggleLocomotion",
+      "guid": "B5A05B274EAF939222F60987228BD3DA",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_PlayExecutedCamera",
+      "guid": "F5D97E3E4999F293046631AD38E346BF",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_SetExecuted",
+      "guid": "453A5D2B46423D6D05836F985CDCFDCC",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_ReceiveBossDebugText",
+      "guid": "A1C44AAD47C4269475673CB2FD43B156",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CS_CreateDebugWidget",
+      "guid": "9B1CD45C4B815C37B8510B8B7FBCE125",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_SetOrientationAndFace",
+      "guid": "F11EDE0B49C93BC66A65C18C52177056",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_FaceTarget",
+      "guid": "586F3AC940791F588CEBF598DE44C86B",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "ApplyResolvedHit",
+      "guid": "73131F89486CE70883A65BB3085440CA",
+      "node_count": 3,
+      "pin_count": 17,
+      "connection_count": 7,
+      "exec_connection_count": 2,
+      "data_connection_count": 5
+    },
+    {
+      "name": "CS_ResetGlobalTimeDilation",
+      "guid": "94B34A8C4B9EFD1B5BEAF593CE07DEDA",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_SlowGlobalTimeDilation",
+      "guid": "90FD7A2744AE5BEF40AD1CBC842A2069",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "ReceiveTick",
+      "guid": "3070C96440CC8773D11824B33932FA2F",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CS_TickAttackClamp",
+      "guid": "086C2FED4A0642C6EF37D7BA04EF7960",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "SetAttackClampActive",
+      "guid": "23221EF24A93BD17D83279BB8FE75645",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "ReceiveBeginPlay",
+      "guid": "90AEC0CD49B12465C0ACF2B34EDC8195",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_LauchCharacterUtil",
+      "guid": "8D4A28734BEA27F3120A2EB1C518DF3C",
+      "node_count": 3,
+      "pin_count": 13,
+      "connection_count": 5,
+      "exec_connection_count": 2,
+      "data_connection_count": 3
+    },
+    {
+      "name": "CS_SetAllReferences",
+      "guid": "458D71834C0F616E8A6599AE9C83DCFF",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "ReceiveAnyDamage",
+      "guid": "263B7072443AFB97666854B697F2BF2D",
+      "node_count": 3,
+      "pin_count": 15,
+      "connection_count": 6,
+      "exec_connection_count": 2,
+      "data_connection_count": 4
+    },
+    {
+      "name": "BndEvt__BP_ThirdPersonCharacter_TargetSystem_K2Node_ComponentBoundEvent_0_ComponentOnTargetLockedOnOff__DelegateSignature",
+      "guid": "D9D27032403A72C3D0412899332AEA85",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "CS_ResetBlock",
+      "guid": "45B948304867EB7FD2B73397A7785EB1",
+      "node_count": 2,
+      "pin_count": 5,
+      "connection_count": 1,
+      "exec_connection_count": 1,
+      "data_connection_count": 0
+    },
+    {
+      "name": "CS_PlayAnim",
+      "guid": "1BE7467B4F52E05EDDF9F9B0683B9C38",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "BndEvt__BP_ThirdPersonCharacter_TargetSystem_K2Node_ComponentBoundEvent_1_ComponentOnTargetLockedOnOff__DelegateSignature",
+      "guid": "20436E1F46704011425086BA84ADA928",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "InpActEvt_F8_K2Node_InputKeyEvent_0",
+      "guid": "C8923D024905D62F8ABEC2A4C5E8B550",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "InpActEvt_V_K2Node_InputKeyEvent_1",
+      "guid": "F5626A8146F959B64E1FDCBA826EF65E",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnCompleted_FB59ECBE4D9265F301655DACE7DE41A2",
+      "guid": "154A60984F44C0183D233C8BD73C1F59",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnBlendOut_FB59ECBE4D9265F301655DACE7DE41A2",
+      "guid": "76FD6B0C4693B938517C0782FF4EEF60",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnInterrupted_FB59ECBE4D9265F301655DACE7DE41A2",
+      "guid": "7CD081224A0F001E65433E923132F181",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnNotifyBegin_FB59ECBE4D9265F301655DACE7DE41A2",
+      "guid": "513179504CCC290A56AC21B56A786F63",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnNotifyEnd_FB59ECBE4D9265F301655DACE7DE41A2",
+      "guid": "97741A524D1FC73985EB54ABA7CB456C",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnCompleted_7F763E98412AA6A2650DF28E7A76937A",
+      "guid": "5CB6FC9B47C2287B1208849468E55230",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnBlendOut_7F763E98412AA6A2650DF28E7A76937A",
+      "guid": "DB9F69D441322955EA286F9286FF88A1",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnInterrupted_7F763E98412AA6A2650DF28E7A76937A",
+      "guid": "6F2C1DAA472D5DED5CD936AE6C2023E0",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnNotifyBegin_7F763E98412AA6A2650DF28E7A76937A",
+      "guid": "D619483E403CD4DDEB7289A925E07772",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "OnNotifyEnd_7F763E98412AA6A2650DF28E7A76937A",
+      "guid": "4D4EE8FE477C7D429B059582DE0DBDA5",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "InpActEvt_MiddleMouseButton_K2Node_InputKeyEvent_2",
+      "guid": "2B6DC410432144A234D82A978393B082",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "InpActEvt_F_K2Node_InputKeyEvent_3",
+      "guid": "EABB87F0486CC1D9890E5FBEEA417E02",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
+    },
+    {
+      "name": "InpActEvt_Zero_K2Node_InputDebugKeyEvent_0",
+      "guid": "B3396DF449126281C49EF6BE48C94B7F",
+      "node_count": 3,
+      "pin_count": 11,
+      "connection_count": 4,
+      "exec_connection_count": 2,
+      "data_connection_count": 2
+    },
+    {
+      "name": "InpActEvt_Gamepad_RightShoulder_K2Node_InputKeyEvent_4",
+      "guid": "ABCEA4214712CEEF6E8B19AA833D2BB2",
+      "node_count": 3,
+      "pin_count": 9,
+      "connection_count": 3,
+      "exec_connection_count": 2,
+      "data_connection_count": 1
     }
   ],
   "stats": {

@@ -125,7 +125,7 @@
   "generated_graphs": [
     {
       "name": "BlueprintUpdateAnimation",
-      "guid": "F0B485954389D3E41E720BBA037BBC88",
+      "guid": "9BCC45C245EDB09DDAF09B9C4ED42FC6",
       "node_count": 3,
       "pin_count": 9,
       "connection_count": 3,
@@ -134,7 +134,7 @@
     },
     {
       "name": "BlueprintBeginPlay",
-      "guid": "54F9A4BF46FD034F56D108811142D7A6",
+      "guid": "D383E5214F34E9C00C2CA7AD2C75DF64",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -143,7 +143,7 @@
     },
     {
       "name": "AnimNotify_TransitionNotify",
-      "guid": "9EE0CA884DD7770BE10E8D91BE683A2E",
+      "guid": "0D41984D4ABEC4877A6B36847315A4C6",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -152,7 +152,7 @@
     },
     {
       "name": "AnimNotify_StaggerFlag",
-      "guid": "749AD6B84439E68E937452A0A75956B3",
+      "guid": "9761724C44941DD7A5D5A9994ABEBDD3",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -161,7 +161,7 @@
     },
     {
       "name": "AnimNotify_VaultingAttack",
-      "guid": "654497194F9208CD64C4998B839EA375",
+      "guid": "2B5C628B450F4009A9C29E8E09145522",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -170,7 +170,7 @@
     },
     {
       "name": "AnimNotify_Appear",
-      "guid": "6DB598BF493EF9881C2A48BEF01F1727",
+      "guid": "973E66BE46484266C7BF34BFA4627A0E",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -179,7 +179,7 @@
     },
     {
       "name": "AnimNotify_Disappear",
-      "guid": "214C227044288F93199B9385DF9CCEAF",
+      "guid": "21BFA83342F0FFF53BEF76A1341885D4",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -188,7 +188,7 @@
     },
     {
       "name": "AnimNotify_DashDown",
-      "guid": "D2AC8F6541CACA8C763C06BC607DA4C4",
+      "guid": "5B52EA2646BD10AAC9F50CA8E552BE14",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -197,7 +197,7 @@
     },
     {
       "name": "AnimNotify_IsInAir",
-      "guid": "955FD43240F687CF827B5B941BC22C49",
+      "guid": "5654C53E433A743B5F23A9B03AA5C5C5",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -206,7 +206,7 @@
     },
     {
       "name": "AnimNotify_Rampage",
-      "guid": "12ACBEC44A6F1E41E976EE824C8C6979",
+      "guid": "F4253858428DB72BF5591A9B1F1586AC",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -215,7 +215,7 @@
     },
     {
       "name": "AnimNotify_JumpAttack",
-      "guid": "3E4E1ABE45290A643E65E1B32DD7A846",
+      "guid": "13BB353F4DA0F0AB0F59139D83FACDFF",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -224,7 +224,7 @@
     },
     {
       "name": "AnimNotify_Evade",
-      "guid": "E6EFA05F452D5D93D1FBAB8BC37C2C7C",
+      "guid": "09DE45E74B9F3FDFB708279763F2EA4C",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -233,7 +233,7 @@
     },
     {
       "name": "AnimNotify_SmallCombo01",
-      "guid": "C89F84814F4FCF57802DF79D7B84E715",
+      "guid": "431A80E043CD9F8D5463A2821A95D4B1",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -242,7 +242,7 @@
     },
     {
       "name": "AnimNotify_BigCombo01",
-      "guid": "60C77E9446A004F8859277B79BEB33CB",
+      "guid": "1F02C8594DB398C61289BE811AABA8FC",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -251,7 +251,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_BossB_AnimGraphNode_TransitionResult_BA5A940E4D240A23BFBA05A35B755BFF",
-      "guid": "4F1ED1C548B00E24018E06AAB0D8F6A5",
+      "guid": "DF71B56843DBEC0EEBDF1FAE98799430",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -260,7 +260,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_BossB_AnimGraphNode_TransitionResult_40C156834A5E12679CCCC883E53CD2A5",
-      "guid": "D508F2CD42968CDA90C34690BE3D2031",
+      "guid": "E3767CB747A243237C46B08612BC60AC",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -269,7 +269,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_BossB_AnimGraphNode_TransitionResult_6428BEE647797E794F3CA9A28019BC23",
-      "guid": "9B3A3B304C503F8ED8305390F83C8E57",
+      "guid": "E73124C24F072C700DFCFA915D8EE7A1",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -278,7 +278,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_BossB_AnimGraphNode_TransitionResult_E170256C418277E05DDFE69B547954F7",
-      "guid": "E1F77DE144FD6B45B034F88E49F1D028",
+      "guid": "629618BA44251E5EC3B83688DAF9B632",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -287,7 +287,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_BossB_AnimGraphNode_TransitionResult_4C1B25A342D938EF6B0452B8AE14CF22",
-      "guid": "3B9F2436410C0992E046FAACF16C404E",
+      "guid": "903A8D254DC6D7995665F9A4B55B6F6A",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -296,7 +296,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_BossB_AnimGraphNode_TransitionResult_0FCC5D5041BBBD3F19E17C8EBF947EDD",
-      "guid": "2F7050A7456B3965F6894FBD53C8C6C2",
+      "guid": "A5B76FC74C5333B5C64CF18569CC4777",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
@@ -305,7 +305,7 @@
     },
     {
       "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_BossB_AnimGraphNode_TransitionResult_044F153F41EB9DD845C39A98356F0075",
-      "guid": "E3FF9EDC460C98C4AEAD199168E01836",
+      "guid": "7C4D59534D883523805394BC00794C35",
       "node_count": 2,
       "pin_count": 5,
       "connection_count": 1,
